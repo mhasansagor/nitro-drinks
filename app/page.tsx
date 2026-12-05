@@ -63,7 +63,6 @@ function StorySection() {
         sizes="(max-width: 767px) 100vw, 46vw"
         priority={false}
       />
-      <h2 className="story-title"><span>Since</span><span>2002</span><span>producing</span></h2>
       <div className="story-product reduced-motion-product" aria-hidden="true">
         <ProductCan orientation="horizontal" flavor="green" />
       </div>
@@ -122,6 +121,7 @@ export default function Home() {
         <StorySection />
         <GallerySection />
         <OutroSection />
+        <h2 className="story-title"><span>Since</span><span>2002</span><span>Prod</span><span>Ucing</span></h2>
         <div className="experience-can" aria-hidden="true">
           <ProductCan flavor="green" />
         </div>

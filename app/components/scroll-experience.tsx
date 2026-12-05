@@ -78,7 +78,7 @@ export default function ScrollExperience({ children }: ScrollExperienceProps) {
       gsap.set(outro, { autoAlpha: 0, yPercent: 2 });
       gsap.set(header, { autoAlpha: 1 });
       gsap.set(storyImage, { xPercent: -5, autoAlpha: 0.8 });
-      gsap.set(storyTitle, { x: 26, autoAlpha: 0.8 });
+      gsap.set(storyTitle, { x: 26, autoAlpha: 0 });
       gsap.set(products, { y: 66, autoAlpha: 0 });
       gsap.set(can, {
         xPercent: -50,
@@ -122,6 +122,7 @@ export default function ScrollExperience({ children }: ScrollExperienceProps) {
         )
         .addLabel("story", 0.38)
         .to(story, { autoAlpha: 0, duration: 0.2 }, 0.62)
+        .to(storyTitle, { autoAlpha: 0, duration: 0.2 }, 0.62)
         .to(gallery, { autoAlpha: 1, duration: 0.2 }, 0.61)
         .to(products, { y: 0, autoAlpha: 1, duration: 0.14, stagger: 0.025 }, 0.65)
         .to(

@@ -364,7 +364,7 @@ button:focus-visible {
 
 .story-title {
   position: absolute;
-  z-index: 4;
+  z-index: 9;
   top: 17.5%;
   left: 65.5%;
   display: flex;
@@ -383,6 +383,10 @@ button:focus-visible {
 
 .story-title span + span {
   margin-top: 0.24em;
+}
+
+.story-title span {
+  white-space: nowrap;
 }
 
 .story-product {
@@ -868,7 +872,7 @@ button:focus-visible {
   opacity: 0;
 }
 
-.experience-stage .story .story-title {
+.experience-stage .story-title {
   z-index: 9;
 }
 
